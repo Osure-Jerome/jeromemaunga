@@ -32,7 +32,6 @@ Currently developing my skills in:
 ### Tools
 - Git
 - GitHub
-- Linux
 - Docker
 
 ## Current Focus
@@ -52,14 +51,6 @@ A full-stack ticketing system with:
 - QR verification
 - Payment integration
 
-
-### NMCS Kenya Website
-A professional organization website featuring:
-
-- Responsive design
-- Member profiles
-- Gallery
-- Contact system
 
 
 ## Goals
